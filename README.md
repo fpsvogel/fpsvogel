@@ -10,7 +10,7 @@ I'm a full-stack developer, Rubyist, former teacher, and a few other things:
 - ✍️ [Blogger](https://fpsvogel.com/posts)
 - 📚 [Reader](https://fpsvogel.com/reading)
 - 👨‍💻 [Bridgetown Core Team member](https://www.bridgetownrb.com/news/welcome-felipe-vogel-to-our-core-team)
-- 🤓 [Latin and ancient Greek nerd](https://github.com/fpsvogel/learn-latin-and-greek)
+- 🤓 [Latin and Ancient Greek nerd](https://github.com/fpsvogel/learn-latin-and-greek)
 
 <!-- - 🎄 [I'm doing Advent of Code in Ruby](https://github.com/fpsvogel/advent-of-code-ruby). You can follow my TILs on [Mastodon](https://ruby.social/@fpsvogel) or [Bluesky](https://fpsvogel.bsky.social). -->
 <!-- - 🤗 [I volunteer as a mentor](https://exercism.org/profiles/fpsvogel/testimonials) on Exercism's Ruby track. -->
