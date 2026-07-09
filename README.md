@@ -5,12 +5,12 @@
 <a href="https://ruby.social/@fpsvogel" alt="Felipe on Mastodon" rel="me"><img src="https://img.shields.io/badge/Mastodon-615ef8?style=flat&logo=mastodon&logoColor=white" /></a>
 <a href="https://fpsvogel.bsky.social" alt="Felipe on Bluesky" rel="me"><img src="https://img.shields.io/badge/Bluesky-0085ff?style=flat&logo=bluesky&logoColor=white" /></a>
 
-I'm a full-stack developer, Rubyist, and former teacher. Things I do:
+I'm a full-stack developer, Rubyist, former teacher, and a few other things:
 
-- ✍️ [I blog about programming](https://fpsvogel.com/posts)
-- 🐎 [I organize the Bluegrass Ruby Users Group](https://bluegrassruby.club/)
-- 📚 [I read](https://fpsvogel.com/reading)
-- 🤓 [I study Latin and ancient Greek](https://github.com/fpsvogel/learn-latin-and-greek)
+- ✍️ [Blogger](https://fpsvogel.com/posts)
+- 📚 [Reader](https://fpsvogel.com/reading)
+- 👨‍💻 [Bridgetown Core Team member](https://www.bridgetownrb.com/news/welcome-felipe-vogel-to-our-core-team)
+- 🤓 [Latin and ancient Greek nerd](https://github.com/fpsvogel/learn-latin-and-greek)
 
 <!-- - 🎄 [I'm doing Advent of Code in Ruby](https://github.com/fpsvogel/advent-of-code-ruby). You can follow my TILs on [Mastodon](https://ruby.social/@fpsvogel) or [Bluesky](https://fpsvogel.bsky.social). -->
 <!-- - 🤗 [I volunteer as a mentor](https://exercism.org/profiles/fpsvogel/testimonials) on Exercism's Ruby track. -->
