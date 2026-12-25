@@ -11,7 +11,6 @@ I'm a full-stack developer, Rubyist, former teacher, and a few other things:
 - 📚 [Reader](https://fpsvogel.com/reading)
 - 👨‍💻 [Bridgetown Core Team member](https://www.bridgetownrb.com/news/welcome-felipe-vogel-to-our-core-team)
 - 🤓 [Latin and Ancient Greek nerd](https://github.com/fpsvogel/learn-latin-and-greek)
-<!-- - 🎄 [I'm doing Advent of Code in Ruby and Roc](https://github.com/fpsvogel/advent-of-code-ruby). You can follow my TILs on [Mastodon](https://ruby.social/@fpsvogel) or [Bluesky](https://fpsvogel.bsky.social). -->
-<!-- - 🤗 [I volunteer as a mentor](https://exercism.org/profiles/fpsvogel/testimonials) on Exercism's Ruby track. -->
+- 🎲 [Dabbler in solo TTRPGs](https://github.com/fpsvogel/solo-ttrpgs)
 
 Want to get in touch? Send me a message on [LinkedIn](https://www.linkedin.com/in/fpsvogel), or you can find my email address in the header of [my website](https://fpsvogel.com/).
